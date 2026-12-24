@@ -1,38 +1,44 @@
+<img src="header.svg" width="100%" alt="Jeff Herbert. I find where vision models fail. Chart: a skin cancer classifier catches 73%, 74%, 77% and 77% of cases on skin types I to IV, 65% on type V and 48% on type VI.">
 
-# Jeff Herbert
-
-Computer science undergraduate at VIT Chennai. I work on computer vision and on finding where models fail: which patients, which conditions, which data.
+I'm a third-year computer science student at VIT Chennai. I research computer vision and medical imaging, and I build the software around it. **I'm looking for research or software engineering internships.**
 
 [Website](https://portfolio-omega-cyan-91.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/jeff-herbert) | [Email](mailto:jeffherbert2106@gmail.com)
 
-### Research
+## Now
 
-**[Hidden at the Darkest Skin Type](https://github.com/notjeffff/skin-tone-gap-fitzpatrick17k)** (first author, accepted at ICCIDS 2027)<br>
-A skin cancer classifier trained on all skin types caught 73–77% of malignant cases on skin types I–IV, but only 48% on type VI. The usual light/dark comparison shows a gap of just 4 points, so it hides the problem.
+- Presenting two papers at ICCIDS in Chennai, 6–8 January 2027
+- Rebuilding [SpotHole](https://github.com/notjeffff/SpotHole-AI) as an Android app that warns riders about potholes, even when the road is flooded
 
-**Cherry Segmentation in Orchards Using Pretrained U-Net with Limited Training Data** (first author, accepted at ICCIDS 2027)<br>
-Pretraining matters most when data is scarce: its advantage grew from 3.4 to 8.3 Dice points as the training set shrank to 10%.
+## Research
 
-**[Attention Enhanced Ensembled Model for Alzheimer's Disease Detection](https://ieeexplore.ieee.org/document/11413794)** (co-author, IEEE ICNGN 2025)<br>
-Deep learning models for detecting Alzheimer's disease from brain MRI scans.
+**[Hidden at the Darkest Skin Type](https://github.com/notjeffff/skin-tone-gap-fitzpatrick17k)**<br>
+First author, accepted at ICCIDS 2027. The usual light/dark comparison shows a 4-point gap. Checking each skin type shows the model misses about half the cancers on the darkest skin.
 
-More papers are submitted or under review. The full list is on [my website](https://portfolio-omega-cyan-91.vercel.app/#research).
+**Cherry Segmentation in Orchards Using Pretrained U-Net with Limited Training Data**<br>
+First author, accepted at ICCIDS 2027. Pretraining helps most when data is scarce: its lead grew from 3.4 to 8.3 Dice points as training data shrank to 10%.
 
-### Building now
+**[Attention Enhanced Ensembled Model for Alzheimer's Disease Detection](https://ieeexplore.ieee.org/document/11413794)**<br>
+Co-author, IEEE ICNGN 2025. Deep learning models for detecting Alzheimer's from brain MRI scans.
 
-**SpotHole** is an Android app that spots potholes while you ride and warns the next rider, even when the road is flooded. It's at an early stage. The [first version](https://github.com/notjeffff/SpotHole-AI) was a web prototype.
+More are submitted or under review. [See the full list](https://portfolio-omega-cyan-91.vercel.app/#research).
 
-### Other projects
+## Projects
 
 **[CrossVerify](https://github.com/kanija16/CrossVerify)** (team project)<br>
-Detects forged identity documents by checking the image against its text, QR code and checksums. Tested on 11,000 synthetic documents.
+Catches forged ID documents by checking the image against its text, QR code and checksums.
 
-**[Women's Health Analytics](https://github.com/notjeffff/Women-s-Health-Analytics)**<br>
-Predicts maternal health risk from three combined datasets. The best of five models reached a macro F1 of 0.86.
+**[Kirubai Charitable Trust website](https://kirubaicharitabletrust.org/)** (pro bono, team project)<br>
+A live site for a local charity. I built the admin panel its staff use to update it. Next.js and Supabase.
 
 **[TurfArena](https://github.com/notjeffff/TurfArena)**<br>
 Sports turf booking with time slots, reviews and tournaments. Node.js, Express and MySQL.
 
-### Tools
+**[Women's Health Analytics](https://github.com/notjeffff/Women-s-Health-Analytics)**<br>
+Predicts maternal health risk from three combined datasets. Best model: macro F1 of 0.86.
 
-Python, PyTorch, scikit-learn, OpenCV, FastAPI, JavaScript, SQL
+## Tech stack
+
+**Machine learning:** PyTorch, TensorFlow, scikit-learn, NumPy, Pandas<br>
+**Languages:** Python, Java, C++, JavaScript, SQL<br>
+**Web and backend:** FastAPI, Node.js, Express, Next.js, MySQL<br>
+**Tools:** Git, LaTeX, Kaggle
