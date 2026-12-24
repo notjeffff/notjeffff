@@ -1,44 +1,86 @@
-<img src="header.svg" width="100%" alt="Jeff Herbert. I find where vision models fail. Chart: a skin cancer classifier catches 73%, 74%, 77% and 77% of cases on skin types I to IV, 65% on type V and 48% on type VI.">
+# Jeff Herbert
 
-I'm a third-year computer science student at VIT Chennai. I research computer vision and medical imaging, and I build the software around it. **I'm looking for research or software engineering internships.**
+![VIT Chennai](https://img.shields.io/badge/VIT_Chennai-B.Tech_CSE-2F4858?style=flat-square)
+![CGPA](https://img.shields.io/badge/CGPA-9.12-2F4858?style=flat-square)
+![Open to](https://img.shields.io/badge/Open_to-Research_and_SWE_internships-3A7D7C?style=flat-square)
 
-[Website](https://portfolio-omega-cyan-91.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/jeff-herbert) | [Email](mailto:jeffherbert2106@gmail.com)
+## About me
 
-## Now
+I'm a third-year computer science student working on **computer vision and medical imaging**. Most of my research asks one question: does a model still work on a different dataset, or on patients it rarely saw in training?
 
-- Presenting two papers at ICCIDS in Chennai, 6–8 January 2027
-- Rebuilding [SpotHole](https://github.com/notjeffff/SpotHole-AI) as an Android app that warns riders about potholes, even when the road is flooded
+I also build software people can use, from a charity's website to an Android app for two-wheeler riders.
+
+---
 
 ## Research
 
-**[Hidden at the Darkest Skin Type](https://github.com/notjeffff/skin-tone-gap-fitzpatrick17k)**<br>
-First author, accepted at ICCIDS 2027. The usual light/dark comparison shows a 4-point gap. Checking each skin type shows the model misses about half the cancers on the darkest skin.
+### [Hidden at the Darkest Skin Type](https://github.com/notjeffff/skin-tone-gap-fitzpatrick17k)
 
-**Cherry Segmentation in Orchards Using Pretrained U-Net with Limited Training Data**<br>
-First author, accepted at ICCIDS 2027. Pretraining helps most when data is scarce: its lead grew from 3.4 to 8.3 Dice points as training data shrank to 10%.
+![Accepted](https://img.shields.io/badge/Accepted-ICCIDS_2027-3A7D7C?style=flat-square)
+![Role](https://img.shields.io/badge/First_author-2F4858?style=flat-square)
 
-**[Attention Enhanced Ensembled Model for Alzheimer's Disease Detection](https://ieeexplore.ieee.org/document/11413794)**<br>
-Co-author, IEEE ICNGN 2025. Deep learning models for detecting Alzheimer's from brain MRI scans.
+> A skin cancer model catches 73–77% of cases on skin types I–IV, but only 48% on type VI.
 
-More are submitted or under review. [See the full list](https://portfolio-omega-cyan-91.vercel.app/#research).
+The usual light/dark comparison shows a gap of just 4 points, so it hides the problem. We tested each skin type separately and checked the result against duplicates, image quality and a second set of skin type labels.
+
+`Python` `PyTorch` `ResNet-50` `EfficientNet`
+
+### Cherry Segmentation in Orchards
+
+![Accepted](https://img.shields.io/badge/Accepted-ICCIDS_2027-3A7D7C?style=flat-square)
+![Role](https://img.shields.io/badge/First_author-2F4858?style=flat-square)
+
+> How much does pretraining help when you have very little data?
+
+A pretrained U-Net reached a Dice score of 0.898. Its lead over training from scratch grew from 3.4 to 8.3 points as the training data shrank to 10%.
+
+`Python` `PyTorch` `U-Net`
+
+### [Alzheimer's Disease Detection from MRI](https://ieeexplore.ieee.org/document/11413794)
+
+![Published](https://img.shields.io/badge/Published-IEEE_ICNGN_2025-3A7D7C?style=flat-square)
+![Role](https://img.shields.io/badge/Co--author-2F4858?style=flat-square)
+
+An attention-enhanced ensemble for detecting Alzheimer's from brain scans. Presented in Singapore.
+
+More papers are submitted or under review: [see the full list](https://portfolio-omega-cyan-91.vercel.app/#research).
+
+---
 
 ## Projects
 
-**[CrossVerify](https://github.com/kanija16/CrossVerify)** (team project)<br>
-Catches forged ID documents by checking the image against its text, QR code and checksums.
+### [SpotHole](https://github.com/notjeffff/SpotHole-AI)
 
-**[Kirubai Charitable Trust website](https://kirubaicharitabletrust.org/)** (pro bono, team project)<br>
-A live site for a local charity. I built the admin panel its staff use to update it. Next.js and Supabase.
+![Status](https://img.shields.io/badge/Status-Rebuilding-B7791F?style=flat-square)
 
-**[TurfArena](https://github.com/notjeffff/TurfArena)**<br>
-Sports turf booking with time slots, reviews and tournaments. Node.js, Express and MySQL.
+An Android app that spots potholes while you ride and warns the next rider, even when the road is flooded.
 
-**[Women's Health Analytics](https://github.com/notjeffff/Women-s-Health-Analytics)**<br>
-Predicts maternal health risk from three combined datasets. Best model: macro F1 of 0.86.
+### [Kirubai Charitable Trust](https://kirubaicharitabletrust.org/)
+
+![Status](https://img.shields.io/badge/Status-Live-3A7D7C?style=flat-square)
+
+A website for a local charity, built pro bono with a student team. I made the admin panel its staff use to update the site.
+
+`Next.js` `React` `Supabase`
+
+### [CrossVerify](https://github.com/kanija16/CrossVerify)
+
+Detects forged ID documents by checking the image against its text, QR code and checksums. Team project, tested on 11,000 synthetic documents.
+
+`Python` `CNN` `OCR`
+
+### [TurfArena](https://github.com/notjeffff/TurfArena)
+
+Sports turf booking with time slots, reviews and tournaments.
+
+`Node.js` `Express` `MySQL`
+
+---
 
 ## Tech stack
 
-**Machine learning:** PyTorch, TensorFlow, scikit-learn, NumPy, Pandas<br>
-**Languages:** Python, Java, C++, JavaScript, SQL<br>
-**Web and backend:** FastAPI, Node.js, Express, Next.js, MySQL<br>
-**Tools:** Git, LaTeX, Kaggle
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,nodejs,java,cpp,js,mysql,git,latex&perline=12" alt="Python, PyTorch, TensorFlow, scikit-learn, FastAPI, Node.js, Java, C++, JavaScript, MySQL, Git, LaTeX"/>
+
+---
+
+[Website](https://portfolio-omega-cyan-91.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/jeff-herbert) | [Email](mailto:jeffherbert2106@gmail.com)
