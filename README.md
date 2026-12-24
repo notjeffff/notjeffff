@@ -2,7 +2,7 @@
 
 ![VIT Chennai](https://img.shields.io/badge/VIT_Chennai-B.Tech_CSE-2F4858?style=flat-square)
 ![CGPA](https://img.shields.io/badge/CGPA-9.12-2F4858?style=flat-square)
-![Open to](https://img.shields.io/badge/Open_to-Research_and_SWE_internships-3A7D7C?style=flat-square)
+![Open to](https://img.shields.io/badge/Open_to-Research%2C_AI%2FML_and_SWE_internships-3A7D7C?style=flat-square)
 
 ## About me
 
